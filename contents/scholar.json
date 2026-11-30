@@ -1,9 +1,9 @@
 {
   "user": "Jo7TvUMAAAAJ",
   "url": "https://scholar.google.com/citations?user=Jo7TvUMAAAAJ&hl=en",
-  "updated": "2026-11-26T17:47:06Z",
-  "citations": 189,
-  "citations_recent": 189,
+  "updated": "2026-11-30T20:21:50Z",
+  "citations": 193,
+  "citations_recent": 193,
   "h_index": 4,
   "h_index_recent": 4,
   "i10_index": 4,
@@ -25,7 +25,7 @@
     },
     {
       "title": "DriveAgent-R1: Advancing VLM-based Autonomous Driving with Active Perception and Hybrid Thinking",
-      "citations": 38,
+      "citations": 39,
       "year": 2025,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:2osOgNQ5qMEC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5635847788066915044,13273096394978228899"
@@ -39,14 +39,14 @@
     },
     {
       "title": "CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies",
-      "citations": 2,
+      "citations": 4,
       "year": 2026,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:IjCSPb-OGe4C",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10739128451494817430"
     },
     {
       "title": "MachEmbodied-U0: Unified Understanding and Generation Model for Embodied Intelligence",
-      "citations": 1,
+      "citations": 2,
       "year": 2026,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:zYLM7Y9cAGgC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4423547314275399969"
