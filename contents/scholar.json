@@ -1,9 +1,9 @@
 {
   "user": "Jo7TvUMAAAAJ",
   "url": "https://scholar.google.com/citations?user=Jo7TvUMAAAAJ&hl=en",
-  "updated": "2026-12-12T23:12:41Z",
-  "citations": 196,
-  "citations_recent": 196,
+  "updated": "2026-12-18T14:03:21Z",
+  "citations": 198,
+  "citations_recent": 198,
   "h_index": 4,
   "h_index_recent": 4,
   "i10_index": 4,
@@ -11,14 +11,14 @@
   "papers": [
     {
       "title": "The robodrive challenge: Drive anytime anywhere in any condition",
-      "citations": 74,
+      "citations": 75,
       "year": 2024,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:d1gkVwhDpl0C",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12209825490286160914"
     },
     {
       "title": "Operational characteristics of mixed-autonomy traffic flow on the freeway with on-and off-ramps and weaving sections: An RL-based approach",
-      "citations": 61,
+      "citations": 62,
       "year": 2021,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:u5HHmVD_uO8C",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14003205782073372057"
@@ -50,6 +50,13 @@
       "year": 2026,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:zYLM7Y9cAGgC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4423547314275399969"
+    },
+    {
+      "title": "SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models",
+      "citations": 0,
+      "year": 2026,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:Tyk-4Ss8FVUC",
+      "cited_by_url": null
     }
   ]
 }
