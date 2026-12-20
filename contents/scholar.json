@@ -1,9 +1,9 @@
 {
   "user": "Jo7TvUMAAAAJ",
   "url": "https://scholar.google.com/citations?user=Jo7TvUMAAAAJ&hl=en",
-  "updated": "2026-12-18T14:03:21Z",
-  "citations": 198,
-  "citations_recent": 198,
+  "updated": "2026-12-20T13:33:27Z",
+  "citations": 201,
+  "citations_recent": 201,
   "h_index": 4,
   "h_index_recent": 4,
   "i10_index": 4,
@@ -25,14 +25,14 @@
     },
     {
       "title": "DriveAgent-R1: Advancing VLM-based Autonomous Driving with Active Perception and Hybrid Thinking",
-      "citations": 42,
+      "citations": 43,
       "year": 2025,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:2osOgNQ5qMEC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5635847788066915044,13273096394978228899"
     },
     {
       "title": "Modalink: Unifying modalities for efficient image-to-pointcloud place recognition",
-      "citations": 13,
+      "citations": 14,
       "year": 2024,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:u-x6o8ySG0sC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4557688102627458029"
@@ -46,10 +46,17 @@
     },
     {
       "title": "MachEmbodied-U0: Unified Understanding and Generation Model for Embodied Intelligence",
-      "citations": 2,
+      "citations": 3,
       "year": 2026,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:zYLM7Y9cAGgC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4423547314275399969"
+    },
+    {
+      "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
+      "citations": 0,
+      "year": 2026,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Jo7TvUMAAAAJ&citation_for_view=Jo7TvUMAAAAJ:Y0pCki6q_DkC",
+      "cited_by_url": null
     },
     {
       "title": "SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models",
